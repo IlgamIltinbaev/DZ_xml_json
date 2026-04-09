@@ -1,0 +1,132 @@
+{
+  "Rates": [
+    {
+      "Id": 1,
+      "Name": "Смарт",
+      "Type": "Групповой",
+      "Constituent": {
+        "GB": 100,
+        "Minuts": 600,
+        "SMS": 200
+      },
+      "Price": {
+        "Sum": 600,
+        "Currency": "rub"
+      }
+    },
+
+    {
+      "Id": 2,
+      "Name": "База",
+      "Type": "Персональный",
+      "Constituent": {
+         "GB": 30 ,
+         "Minuts": 200 ,
+         "SMS": 50 
+      },
+      "Price": {
+         "Sum": 300 ,
+         "Currency": "rub" 
+      }
+    },
+
+    {
+      "Id": 3,
+      "Name": "Семья+",
+      "Type": "Семейный",
+      "Constituent": {
+         "GB": 200 ,
+         "Minuts": 1000 ,
+         "SMS": 800 
+      },
+      "Price": {
+         "Sum": 1000 ,
+         "Currency": "rub" 
+      }
+    }
+  ],
+
+  "Clients": [
+    {
+      "Id": 1,
+      "Name": "Иван",
+      "SurName": "Иванов",
+      "Information": {
+        "Date": "2026-04-06T14:00:00",
+        "Contact": "+798756456456"
+      },
+      "Rate": {
+         "RateName": "Смарт" ,
+         "Payment": "Карта" 
+      }
+    },
+    {
+      "Id": 2,
+      "Name": "Ильгам",
+      "SurName": "Ильтинбаев",
+      "Information": {
+        "Date": "2026-04-06T15:30:00",
+        "Contact": "+798767438933"
+      },
+      "Rate": {
+         "RateName": "База" ,
+         "Payment": "QR" 
+      }
+    },
+    {
+      "Id": 3,
+      "Name": "Азат",
+      "SurName": "Шагиев",
+      "Information": {
+        "Date": "2026-04-06T15:30:00",
+        "Contact": "+798767098783"
+      },
+      "Rate": {
+        "RateName": "Семья+",
+        "Payment": "QR"
+      }
+    }
+  ],
+
+    "Operators": [
+      {
+        "Id": 1,
+        "Name": "Мегафон",
+        "Location": "Москва",
+        "ClientInfo": {
+           "ClientID": 1 ,
+           "Rate": "Смарт" 
+        },
+        "Info": {
+           "Contact": "+798473870409" ,
+           "Chart": "8:00-20:00"
+        }
+      },
+      {
+        "Id": 2,
+        "Name": "МТС",
+        "Location": "Санкт-Петербург",
+        "ClientInfo": {
+           "ClientID": 2 ,
+           "Rate": "База" 
+        },
+        "Info": {
+           "Contact": "+79585483933" ,
+           "Chart": "8:00-20:00" 
+        }
+      },
+      {
+        "Id": 3,
+        "Name": "Билайн",
+        "Location": "Екатеринбург",
+        "ClientInfo": {
+           "ClientID": 3 ,
+           "Rate": "Семья+" 
+        },
+        "Info": {
+           "Contact": "+79312123342" ,
+           "Chart": "8:00-20:00" 
+        }
+      }
+    ]
+}
